@@ -1,0 +1,40 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.swp
+*~
+.idea/
+.vscode/
+*.code-workspace
+
+# Local env / secrets (never commit)
+.env
+.env.*
+!.env.example
+*.pem
+*.p12
+*.pfx
+secrets/
+signing/
+*.local
+
+# Build / package leftovers (this repo is docs-only)
+out/
+build/
+dist/
+*.exe
+*.vst3/
+*.dll
+*.obj
+*.pdb
+*.ilk
+*.exp
+*.lib
+
+# Python / caches
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
