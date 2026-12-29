@@ -1,0 +1,48 @@
+Blak Marigold Pro Plugins — Showcase Repository License
+=======================================================
+
+This repository contains documentation and screenshots that describe
+Blak Marigold Pro audio plug-ins. It does **not** contain plug-in source
+code, DSP implementations, installers, or binaries.
+
+
+1. Documentation text (README and other Markdown in this repository)
+-------------------------------------------------------------------
+
+Documentation text in this repository is licensed under the
+Creative Commons Attribution 4.0 International License (CC BY 4.0).
+
+You are free to share and adapt the text for any purpose, including
+commercial use, provided you give appropriate credit, provide a link to
+the license, and indicate if changes were made.
+
+Full license text:
+https://creativecommons.org/licenses/by/4.0/
+
+Legal code:
+https://creativecommons.org/licenses/by/4.0/legalcode
+
+
+2. Images, screenshots, and visual assets
+-----------------------------------------
+
+All images, screenshots, mockups, and other visual assets in this
+repository (including files under docs/images/) are
+
+  Copyright (c) 2026 Blak Marigold Pro LLC / Michael Smith.
+  All rights reserved.
+
+No permission is granted to copy, redistribute, modify, or use these
+images except for viewing this repository as published on GitHub and
+normal GitHub caching/CDN delivery of the repository contents.
+
+
+3. Plug-in software
+-------------------
+
+Blak Marigold Pro EQ, Pro Comp, Pro G Stage, and related updaters and
+installers are proprietary software of Blak Marigold Pro LLC.
+They are **not** licensed under this file. Source code is private and
+available to hiring teams on request. Installers and binaries are
+distributed separately under the terms published at
+https://www.blakmarigold.com.
